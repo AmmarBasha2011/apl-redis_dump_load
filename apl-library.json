@@ -1,20 +1,20 @@
 {
-  "name": "redis_dump_load",
-  "package": "redis-dump-load",
-  "version": "1.0.0",
-  "title": "مكتبة redis_dump_load — مكتبة redisdl للغة APL للغة APL",
-  "description": "مكتبة redisdl للغة APL. كلمات عربية للغة APL تلف حزمة redisdl.",
-  "entry": "redis_dump_load_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "redis-dump-load"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "redis_dump_load"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-redis_dump_load"
+ "name": "redis_dump_load",
+ "package": "redis-dump-load",
+ "version": "1.0.0",
+ "title": "مكتبة redis_dump_load للغة APL",
+ "description": "مكتبة redisdl للغة APL. كلمات عربية للغة APL تلف حزمة redisdl.",
+ "entry": "redis_dump_load_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "redis-dump-load"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "redis_dump_load"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-redis_dump_load"
 }
